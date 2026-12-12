@@ -17,7 +17,8 @@ const instrumentSerif = Instrument_Serif({
 
 export const metadata: Metadata = {
   title: "Eliot's Portfolio",
-  description: "Eliot Boda's personal portfolio website.",
+  description:
+    "Eliot Boda is a computer science student at UC San Diego building software across systems, AI, and robotics.",
 }
 
 export default function RootLayout({

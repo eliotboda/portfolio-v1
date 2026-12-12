@@ -2,50 +2,120 @@
 
 const experience = [
   {
+    company: "Peraton",
+    role: "Incoming Software Engineering Co-op",
+    period: "Jan 2027 - Aug 2027",
+    description:
+      "Will support County of San Diego technology initiatives, including AI-assisted improvements to departmental workflows and public services.",
+    links: [{ label: "peraton", href: "https://www.peraton.com/" }],
+  },
+  {
+    company: "RevX",
+    role: "Founding Software Engineer",
+    period: "Apr 2026 - Present",
+    description:
+      "Co-founded an automotive repair marketplace on the App Store that connects drivers with nearby mechanics through location-based matching, real-time messaging, and AI diagnostics.",
+    links: [
+      { label: "revx", href: "https://revx.website/" },
+      { label: "app store", href: "https://apps.apple.com/us/app/revx-website/id6831411289" },
+    ],
+  },
+  {
     company: "Maynooth University",
     role: "Robotics Software Intern",
     period: "Summer 2026",
     description:
-      "AURA is a research project developing a sustainable autonomous agriculture robotic platform.",
-    link: { label: "aura", href: "https://aura-mu.github.io/" },
+      "Developed computer vision pipelines and modular ROS 2 services for AURA, an autonomous agricultural robotics research platform.",
+    links: [{ label: "aura", href: "https://aura-mu.github.io/" }],
+  },
+  {
+    company: "Triton Web Developers",
+    role: "Vice President & Web Developer",
+    period: "Apr 2026 - Present",
+    description:
+      "Leading a 20+ member student development organization building software for campus and community organizations.",
+    links: [{ label: "twd", href: "https://tritonwebdev.github.io" }],
   },
   {
     company: "UCSD",
     role: "Information Technology Support Specialist",
     period: "2025 - 2026",
-    description: "Managing user accounts and device deployments across a 30,000+ user enterprise environment at UC San Diego ITS.",
+    description:
+      "Supported user accounts, device deployments, and technical troubleshooting across UC San Diego's enterprise IT environment.",
   },
 ]
 
 const projects = [
   {
-    title: "RevX",
+    title: "DurableQ",
     description:
-      "A vehicle repair marketplace that connects drivers with nearby mechanics through swipe-based matching, with AI diagnosis from symptoms, photos, and audio, plus realtime chat.",
-    links: [{ label: "demo", href: "https://rev-x-dev-build.vercel.app/" }],
+      "A fault-tolerant PostgreSQL-backed job queue in Go with leases, retries, and fencing, chaos-tested against worker crashes and database restarts.",
+    links: [
+      { label: "github", href: "https://github.com/eliotboda/durableq" },
+      { label: "site", href: "https://eliotboda.github.io/durableq/" },
+    ],
+  },
+  {
+    title: "NetProbe",
+    description:
+      "A zero-copy C++20 packet capture analyzer with TCP stream reassembly, decoding 38.6 million packets per second on a single core.",
+    links: [{ label: "github", href: "https://github.com/eliotboda/netprobe" }],
+  },
+  {
+    title: "FlightSim",
+    description:
+      "A six-degree-of-freedom F-16 flight dynamics simulator in C++ with an altitude and airspeed autopilot, validated against JSBSim.",
+    links: [
+      { label: "github", href: "https://github.com/eliotboda/flightsim" },
+      { label: "report", href: "https://eliotboda.github.io/flightsim/" },
+    ],
+  },
+  {
+    title: "EngineRUL",
+    description:
+      "A machine learning pipeline predicting aircraft engine remaining useful life on NASA's C-MAPSS data, with leakage-safe evaluation and conformal prediction intervals.",
+    links: [
+      { label: "github", href: "https://github.com/eliotboda/engine-rul" },
+      { label: "dashboard", href: "https://eliotboda.github.io/engine-rul/" },
+    ],
+  },
+  {
+    title: "RTTelemetry",
+    description:
+      "Real-time FreeRTOS telemetry firmware for the STM32F407 with DMA-driven sampling and lock-free buffering, validated in Renode emulation.",
+    links: [{ label: "github", href: "https://github.com/eliotboda/rttelemetry" }],
+  },
+  {
+    title: "Tripboard",
+    description:
+      "A travel planner with a day-by-day itinerary, route map, and budget, plus AI extraction of booking details from uploaded confirmations.",
+    links: [
+      { label: "github", href: "https://github.com/eliotboda/tripboard" },
+      { label: "demo", href: "https://tripboard-coral.vercel.app/demo" },
+    ],
   },
   {
     title: "SourceCheck",
     description:
-      "A fact verification tool that extracts claims from research writing, checks them against research papers, and returns a claim-by-claim audit with a corrected version, built @ SDxUCSD Agent Hackathon.",
-    links: [{ label: "github", href: "https://github.com/Eliot-2006/SourceCheck" }],
-  },
-  {
-    title: "FlipIt",
-    description:
-      "An autonomous resale agent that identifies thrift store finds, estimates profit, drafts listings, and hunts marketplaces for rare items, built @ UCSD DiamondHacks.",
-    links: [{ label: "github", href: "https://github.com/Jay-Thpr/FlipIt" }],
+      "A fact verification tool that checks claims in research writing against source papers and identifies unsupported information, built @ SDxUCSD Agent Hackathon.",
+    links: [{ label: "github", href: "https://github.com/eliotboda/SourceCheck" }],
   },
   {
     title: "CAfE",
     description:
-      "An automated compliance form-filling engine that streamlines paperwork and reduces manual entry, built @ LPL Financial Hackathon.",
+      "An automated compliance form-filling engine that streamlines paperwork and reduces manual data entry, built @ LPL Financial Hackathon.",
     links: [{ label: "github", href: "https://github.com/Rafael215/compliance-autofill-engine" }],
+  },
+  {
+    title: "FlipIt",
+    description:
+      "An autonomous resale agent that identifies thrift store finds, estimates profit, and drafts marketplace listings, built @ UCSD DiamondHacks.",
+    links: [{ label: "github", href: "https://github.com/Jay-Thpr/FlipIt" }],
   },
   {
     title: "Malaysian Housing Predictor",
     description:
-      "A machine learning project that predicts Malaysian housing prices from market and property features.",
+      "A machine learning model that predicts Malaysian housing prices from market and property features.",
     links: [
       {
         label: "github",
@@ -56,7 +126,7 @@ const projects = [
 ]
 
 const socialLinks = [
-  { label: "github", href: "https://github.com/Eliot-2006" },
+  { label: "github", href: "https://github.com/eliotboda" },
   { label: "linkedin", href: "https://www.linkedin.com/in/eliotboda/" },
   { label: "email", href: "mailto:eboda@ucsd.edu" },
 ]
@@ -89,7 +159,7 @@ export function PortfolioSection() {
       <section className="mb-10">
         <h2 className="text-foreground text-xl mb-3">about</h2>
         <p className="text-foreground/60 text-sm leading-relaxed">
-          Hi, I&apos;m Eliot. I study computer science at UCSD. I&apos;m interested in AI, and I also enjoy staying active and spending time outside.
+          Hi, I&apos;m Eliot. I study computer science at UCSD and enjoy building software across systems, AI, and robotics. Outside of programming, I like staying active and spending time outdoors.
         </p>
       </section>
 
@@ -107,13 +177,18 @@ export function PortfolioSection() {
                 <span className="text-foreground/30 text-xs shrink-0">{item.period}</span>
               </div>
               <p className="text-foreground/50 text-sm mt-0.5">{item.description}</p>
-              {item.link && (
-                <a
-                  href={item.link.href}
-                  className="inline-block mt-1 text-foreground/30 hover:text-foreground/60 text-xs transition-colors"
-                >
-                  [{item.link.label}]
-                </a>
+              {item.links && (
+                <div className="flex gap-3 mt-1">
+                  {item.links.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.href}
+                      className="text-foreground/30 hover:text-foreground/60 text-xs transition-colors"
+                    >
+                      [{link.label}]
+                    </a>
+                  ))}
+                </div>
               )}
             </div>
           ))}
