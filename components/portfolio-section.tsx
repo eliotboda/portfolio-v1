@@ -29,14 +29,6 @@ const experience = [
     links: [{ label: "aura", href: "https://aura-mu.github.io/" }],
   },
   {
-    company: "Triton Web Developers",
-    role: "Vice President & Web Developer",
-    period: "Apr 2026 - Present",
-    description:
-      "Leading a 20+ member student development organization building software for campus and community organizations.",
-    links: [{ label: "twd", href: "https://tritonwebdev.github.io" }],
-  },
-  {
     company: "UCSD",
     role: "Information Technology Support Specialist",
     period: "2025 - 2026",
